@@ -1,0 +1,17 @@
+# Build output
+/bin/
+/dist/
+/disk-analyser
+
+# Test output
+*.test
+*.out
+coverage.*
+
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+*.swp
